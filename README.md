@@ -224,7 +224,7 @@ Balancing media-rich content with fast loading speeds.
 ### Live Website
 
 Add your deployed website URL here:
-
+https://dineshchanduaragala.github.io/editkaro_website/
 
 ### GitHub Repository
 
