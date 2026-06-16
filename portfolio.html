@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<h1>Portfolio</h1>
+
+<div class="filters">
+<button onclick="filterVideos('all')">All</button>
+<button onclick="filterVideos('gaming')">Gaming</button>
+<button onclick="filterVideos('football')">Football</button>
+<button onclick="filterVideos('ecommerce')">eCommerce</button>
+<button onclick="filterVideos('anime')">Anime</button>
+</div>
+
+<div class="portfolio-grid">
+
+<div class="video-card gaming">
+<video controls>
+<source src="videos/gaming.mp4">
+</video>
+<h3>Gaming Edit</h3>
+</div>
+
+<div class="video-card football">
+<video controls>
+<source src="videos/football.mp4">
+</video>
+<h3>Football Edit</h3>
+</div>
+
+<div class="video-card ecommerce">
+<video controls>
+<source src="videos/ecommerce.mp4">
+</video>
+<h3>eCommerce Ad</h3>
+</div>
+
+<div class="video-card anime">
+<video controls>
+<source src="videos/anime.mp4">
+</video>
+<h3>Anime Edit</h3>
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
